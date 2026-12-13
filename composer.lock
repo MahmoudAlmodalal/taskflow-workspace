@@ -4,12 +4,6 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-<<<<<<< HEAD
-    "content-hash": "9c491b8531eec05ba41a11d9276a5749",
-    "packages": [
-        {
-=======
-<<<<<<< HEAD
     "content-hash": "50a9cf43c3c522104b200bfdbe2e0e54",
     "packages": [
         {
@@ -90,12 +84,6 @@
             "time": "2025-02-13T15:07:54+00:00"
         },
         {
-=======
-    "content-hash": "9c491b8531eec05ba41a11d9276a5749",
-    "packages": [
-        {
->>>>>>> 77a97cf (Initial commit)
->>>>>>> 1fea9de (update)
             "name": "brick/math",
             "version": "0.12.3",
             "source": {
@@ -468,9 +456,6 @@
             "time": "2024-02-05T11:56:58+00:00"
         },
         {
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
             "name": "dompdf/dompdf",
             "version": "v3.1.0",
             "source": {
@@ -626,9 +611,6 @@
             "time": "2024-04-29T13:26:35+00:00"
         },
         {
-=======
->>>>>>> 77a97cf (Initial commit)
->>>>>>> 1fea9de (update)
             "name": "dragonmantank/cron-expression",
             "version": "v3.4.0",
             "source": {
@@ -2140,9 +2122,6 @@
             "time": "2024-09-21T08:32:55+00:00"
         },
         {
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
             "name": "masterminds/html5",
             "version": "2.10.0",
             "source": {
@@ -2210,9 +2189,6 @@
             "time": "2025-07-25T09:04:22+00:00"
         },
         {
-=======
->>>>>>> 77a97cf (Initial commit)
->>>>>>> 1fea9de (update)
             "name": "monolog/monolog",
             "version": "3.9.0",
             "source": {
@@ -3478,9 +3454,6 @@
             "time": "2025-06-25T14:20:11+00:00"
         },
         {
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
             "name": "sabberworm/php-css-parser",
             "version": "v8.9.0",
             "source": {
@@ -3547,9 +3520,6 @@
             "time": "2025-07-11T13:20:48+00:00"
         },
         {
-=======
->>>>>>> 77a97cf (Initial commit)
->>>>>>> 1fea9de (update)
             "name": "symfony/console",
             "version": "v6.4.23",
             "source": {
@@ -8503,30 +8473,12 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-<<<<<<< HEAD
-    "stability-flags": [],
-=======
-<<<<<<< HEAD
     "stability-flags": {},
-=======
-    "stability-flags": [],
->>>>>>> 77a97cf (Initial commit)
->>>>>>> 1fea9de (update)
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.1"
     },
-<<<<<<< HEAD
-    "platform-dev": [],
-    "plugin-api-version": "2.2.0"
-=======
-<<<<<<< HEAD
     "platform-dev": {},
     "plugin-api-version": "2.6.0"
-=======
-    "platform-dev": [],
-    "plugin-api-version": "2.2.0"
->>>>>>> 77a97cf (Initial commit)
->>>>>>> 1fea9de (update)
 }

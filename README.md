@@ -21,7 +21,7 @@ The repository keeps the original Laravel application and its domain models, whi
 
 ```bash
 cd demo
-npm install
+npm ci
 npm run dev
 ```
 
@@ -38,7 +38,15 @@ The Pages workflow builds only `demo/`, so the experimental preview remains depl
 
 ## Run the Laravel application
 
-The backend continues to use the project’s existing Laravel setup. Follow the environment and database instructions in [`INSTALLATION.md`](INSTALLATION.md), then run the application through the normal Laravel development server. The GitHub Pages site is not a replacement for authenticated backend routes; it is a lightweight, independent product surface for evaluation and presentation.
+The original backend includes task and category management and a PDF export. From the repository root, use PHP 8.1+, Composer, and a supported local database:
+
+```bash
+cp .env.example .env
+composer install
+php artisan key:generate
+```
+
+Set the database connection in `.env` before running `php artisan migrate`, then start the development server with `php artisan serve`. See [the installation notes](INSTALLATION.md) for more on required extensions and configuration. The independent Pages demo does not use these steps or connect to this database.
 
 ## Repository structure
 
